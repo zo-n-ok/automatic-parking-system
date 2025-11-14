@@ -1,0 +1,10 @@
+Arduino UNO
+Jumper Wires
+Breadboard
+Servo Motor
+LCD Display With I2C Module
+IR Sensor
+card board
+color papers
+glue gun & glue stick
+toy car
